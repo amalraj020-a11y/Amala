@@ -273,7 +273,7 @@ The system connects user interaction, AI model providers, memory, automation, an
 ```mermaid
 flowchart TD
 
-    USER["Raj / User"]
+    USER["Raj / CEO-Founder"]
 
     USER --> INTERFACE["AI Interface"]
 
