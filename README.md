@@ -245,12 +245,11 @@ Maintaining research records, development notes and daily activity reports.
 <tr>
 <td width="64%" valign="middle">
 
-Amala AI Architecture⭐
-
+### Amala AI Architecture ⭐
 
 Amala's architecture is designed around modular AI components.
 
-The system connects user interaction, AI model providers, memory, automation and development tools.
+The system connects user interaction, AI model providers, memory, automation, and development tools.
 
 **Architecture Principles**
 
@@ -281,35 +280,22 @@ flowchart TD
     INTERFACE --> AMALA["AMALA AI"]
 
     AMALA --> MODEL["AI Model Providers"]
-
     AMALA --> MEMORY["Context & Memory"]
-
     AMALA --> AUTOMATION["Automation Engine"]
-
     AMALA --> DEVELOPMENT["Software Development"]
-
     AMALA --> RESEARCH["Research Engine"]
-
     AMALA --> GITHUB["GitHub Integration"]
-
     AMALA --> COMMUNICATION["Communication Channels"]
 
     MODEL --> OUTPUT["Response Generation"]
-
     MEMORY --> OUTPUT
-
     AUTOMATION --> OUTPUT
-
     DEVELOPMENT --> OUTPUT
-
     RESEARCH --> OUTPUT
-
     GITHUB --> OUTPUT
-
     COMMUNICATION --> OUTPUT
 
     OUTPUT --> INTERFACE
----
 ```
 
 <!-- ================= AI ECOSYSTEM ================= -->
