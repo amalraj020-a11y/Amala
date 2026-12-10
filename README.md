@@ -135,11 +135,17 @@ The vision is to build an assistant that can understand requests, organize work 
 
 **The goal is not just to chat. It's to help get things done.**
 
+
+<div align="right">
+    <img width="480" height="360" alt="StarGIF" src="https://github.com/user-attachments/assets/692d13b5-f69e-4986-9f9e-af52ba45b0bc" />
+</div>
+
+
 </td>
 
 <td width="40%" align="center" valign="middle">
 
-<img src="./haruhire.png" width="100%" alt="Amala AI Assistant"/>
+<img src="./haruhiro.png" width="100%" alt="Amala AI Assistant"/>
 
 </td>
 </tr>
@@ -238,6 +244,9 @@ Maintaining research records, development notes and daily activity reports.
 <table>
 <tr>
 <td width="64%" valign="middle">
+
+Amala AI Architecture⭐
+
 
 Amala's architecture is designed around modular AI components.
 
