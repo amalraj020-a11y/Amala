@@ -487,7 +487,7 @@ An AI-assisted learning project.
 
 <td width="38%" align="center" valign="middle">
 
-<img src="./dark-red.jpg" width="100%" alt="Amala Current Activities"/>
+<img src="./cyber.jpg" height="50%" width="50%" alt="Amala Current Activities"/>
 
 </td>
 </tr>
@@ -625,7 +625,7 @@ Multimax — Tamil Nadu, India.
 
 <td width="35%" align="center" valign="middle">
 
-<img src="./mary.png" width="100%" alt="Amala"/>
+<img src="./girl.jpg" height="50%" width="50%" alt="Amala"/>
 
 <br/><br/>
 
